@@ -1,4 +1,4 @@
-# Dashboard Practice
+# Admin Dashboard
 
 A modern, responsive React dashboard application built with Vite, featuring a beautiful UI with dark/light mode toggle and comprehensive analytics components.
 
